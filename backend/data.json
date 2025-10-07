@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "_id": "1759815856251",
+      "name": "ayoub",
+      "totalFees": 100,
+      "remainingFees": 70,
+      "sessionsTotal": 10,
+      "sessionsDone": 3
+    }
+  ]
+}
